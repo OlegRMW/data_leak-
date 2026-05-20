@@ -10,7 +10,18 @@ from src.pii_detection.detector import detect_pii
 
 
 TABLE_EXTENSIONS = {".csv", ".xlsx", ".xls", ".parquet"}
-IDENTIFIER_CATEGORIES = {"full_name", "passport_rf", "snils", "inn", "phone", "email", "address", "birth_date", "bank_card"}
+IDENTIFIER_CATEGORIES = {
+    "full_name",
+    "passport_rf",
+    "snils",
+    "inn",
+    "inn_person",
+    "phone",
+    "email",
+    "address",
+    "birth_date",
+    "bank_card",
+}
 MAX_COLUMN_SAMPLE_VALUES = 300
 
 
@@ -89,6 +100,12 @@ def analyze_table_file(record: FileRecord, max_rows: int) -> dict[str, Any] | No
     summary["row_combinations"] = dict(row_combinations.most_common(50))
     summary["pii_columns"] = {category: sorted(columns)[:50] for category, columns in pii_columns.items()}
     summary["sensitive_columns"] = sorted(sensitive_columns)[:100]
+    rows_analyzed = max(int(summary["rows_analyzed"] or 0), 1)
+    summary["pii_row_ratio"] = round(int(summary["rows_with_pii"]) / rows_analyzed, 4)
+    summary["sensitive_row_ratio"] = round(int(summary["rows_with_sensitive_pii"]) / rows_analyzed, 4)
+    summary["combo_row_ratio"] = round(int(summary["rows_with_sensitive_combo"]) / rows_analyzed, 4)
+    summary["pii_column_count"] = sum(len(columns) for columns in summary["pii_columns"].values())
+    summary["sensitive_column_count"] = len(summary["sensitive_columns"])
     if summary["rows_analyzed"] >= max_rows:
         summary["warnings"].append(f"Table analysis limited to max_rows={max_rows}")
     return summary

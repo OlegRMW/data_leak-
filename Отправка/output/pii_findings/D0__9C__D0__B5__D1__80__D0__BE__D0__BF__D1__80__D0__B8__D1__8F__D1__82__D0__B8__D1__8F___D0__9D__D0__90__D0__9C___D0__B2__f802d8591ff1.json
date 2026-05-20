@@ -1,0 +1,55 @@
+{
+  "file_path": "C:\\Users\\Admin\\Desktop\\hackaton\\Отправка\\share\\share\\Тесты\\%D0%9C%D0%B5%D1%80%D0%BE%D0%BF%D1%80%D0%B8%D1%8F%D1%82%D0%B8%D1%8F_%D0%9D%D0%90%D0%9C_%D0%B2%D0%B5%D1%81%D0%BD%D0%B0_2022.pdf",
+  "relative_path": "%D0%9C%D0%B5%D1%80%D0%BE%D0%BF%D1%80%D0%B8%D1%8F%D1%82%D0%B8%D1%8F_%D0%9D%D0%90%D0%9C_%D0%B2%D0%B5%D1%81%D0%BD%D0%B0_2022.pdf",
+  "file_format": ".pdf",
+  "categories": {
+    "passport_rf": {
+      "count": 1,
+      "samples_masked": [
+        "22***08"
+      ]
+    }
+  },
+  "features": {
+    "has_passport_and_snils": false,
+    "has_government_id_bundle": false,
+    "has_card_and_phone": false,
+    "has_payment_bundle": false,
+    "has_contact_bundle": false,
+    "has_full_identity_bundle": false,
+    "unique_persons": 0,
+    "total_findings": 1,
+    "value_findings": 1,
+    "weak_keyword_findings": 0,
+    "sensitive_findings": 1,
+    "direct_identifier_findings": 1,
+    "contact_findings": 0,
+    "financial_findings": 0,
+    "category_count": 1,
+    "sensitive_category_count": 1,
+    "text_length": 9957,
+    "file_size_bytes": 139142,
+    "is_structured": false,
+    "is_image_or_scan": false,
+    "pdn_density": 0.1,
+    "value_pdn_density": 0.1
+  },
+  "metadata": {
+    "extraction": {
+      "pages": 5,
+      "extractor": "pdfplumber"
+    },
+    "validation": {
+      "passport_rf_not_inn": {
+        "candidates": 1,
+        "valid": 1,
+        "rejected": 0
+      },
+      "inn": {
+        "candidates": 1,
+        "valid": 0,
+        "rejected": 1
+      }
+    }
+  }
+}

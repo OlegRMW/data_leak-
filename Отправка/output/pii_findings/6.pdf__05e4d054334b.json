@@ -1,0 +1,49 @@
+{
+  "file_path": "C:\\Users\\Admin\\Desktop\\hackaton\\Отправка\\share\\share\\Тесты\\6.pdf",
+  "relative_path": "6.pdf",
+  "file_format": ".pdf",
+  "categories": {
+    "address": {
+      "count": 2,
+      "samples_masked": [
+        "***"
+      ]
+    },
+    "health": {
+      "count": 4,
+      "samples_masked": [
+        "ин***ь"
+      ]
+    }
+  },
+  "features": {
+    "has_passport_and_snils": false,
+    "has_government_id_bundle": false,
+    "has_card_and_phone": false,
+    "has_payment_bundle": false,
+    "has_contact_bundle": false,
+    "has_full_identity_bundle": false,
+    "unique_persons": 0,
+    "total_findings": 6,
+    "value_findings": 0,
+    "weak_keyword_findings": 6,
+    "sensitive_findings": 4,
+    "direct_identifier_findings": 0,
+    "contact_findings": 2,
+    "financial_findings": 0,
+    "category_count": 2,
+    "sensitive_category_count": 1,
+    "text_length": 100209,
+    "file_size_bytes": 974078,
+    "is_structured": false,
+    "is_image_or_scan": false,
+    "pdn_density": 0.06,
+    "value_pdn_density": 0.0
+  },
+  "metadata": {
+    "extraction": {
+      "docling_used": true,
+      "extractor": "docling"
+    }
+  }
+}

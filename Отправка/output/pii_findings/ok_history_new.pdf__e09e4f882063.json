@@ -10,19 +10,35 @@
       ]
     },
     "address": {
-      "count": 2,
+      "count": 1,
       "samples_masked": [
-        "за***н",
-        "***"
+        "за***н"
       ]
     }
   },
   "features": {
     "has_passport_and_snils": false,
+    "has_government_id_bundle": false,
     "has_card_and_phone": false,
+    "has_payment_bundle": false,
+    "has_contact_bundle": false,
     "has_full_identity_bundle": false,
     "unique_persons": 1,
-    "pdn_density": 0.33
+    "total_findings": 2,
+    "value_findings": 1,
+    "weak_keyword_findings": 1,
+    "sensitive_findings": 0,
+    "direct_identifier_findings": 0,
+    "contact_findings": 1,
+    "financial_findings": 0,
+    "category_count": 2,
+    "sensitive_category_count": 0,
+    "text_length": 9100,
+    "file_size_bytes": 48562,
+    "is_structured": false,
+    "is_image_or_scan": false,
+    "pdn_density": 0.22,
+    "value_pdn_density": 0.11
   },
   "metadata": {
     "extraction": {

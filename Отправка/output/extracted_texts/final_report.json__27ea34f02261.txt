@@ -1,0 +1,105 @@
+stats
+total_files
+15
+processed_files
+15
+skipped_files
+0
+error_files
+0
+items
+path
+C:\Users\Admin\Desktop\hackaton\Отправка\share\share\Документы партнеров\version-090924.pdf
+relative_path
+version-090924.pdf
+file_format
+.pdf
+document_type
+согласие на обработку ПДн
+pii_categories
+address
+bank_account
+bik
+email
+inn_legal
+passport_rf
+finding_counts
+email
+1
+passport_rf
+9
+inn_legal
+9
+bik
+1
+bank_account
+1
+address
+1
+features
+has_passport_and_snils
+False
+has_government_id_bundle
+False
+has_card_and_phone
+False
+has_payment_bundle
+True
+has_contact_bundle
+False
+has_full_identity_bundle
+False
+unique_persons
+0
+total_findings
+22
+value_findings
+21
+weak_keyword_findings
+1
+sensitive_findings
+9
+direct_identifier_findings
+9
+contact_findings
+2
+financial_findings
+2
+category_count
+6
+sensitive_category_count
+1
+text_length
+32000
+file_size_bytes
+195234
+is_structured
+False
+is_image_or_scan
+False
+pdn_density
+0.688
+value_pdn_density
+0.656
+risk_level
+high
+risk_score
+18
+reasons
+Risk components: pii_sensitivity=17, massiveness=5, context_suspicion=0, legitimate_context=-4
+address: 1 found (+1)
+bank_account: 1 found (+2)
+bik: 1 found (+1)
+email: 1 found (+1)
+inn_legal: 9 found (+1+2 count)
+passport_rf: 9 found (+5+4 count)
+Many non-keyword PII findings (>=10) (+3 massiveness)
+Several sensitive identifiers (>=3) (+2 massiveness)
+Formal business context without personal high-impact identifiers (-4 legitimate context)
+recommendation
+Ручная проверка в первую очередь; при подтверждении перенести в защищенный контур или удалить при отсутствии основания хранения.
+table_analysis
+extracted_text_path
+C:\Users\Admin\Desktop\hackaton\Отправка\output\extracted_texts\version-090924.pdf__7bfd66d44a82.txt
+pii_findings_path
+C:\Users\Admin\Desktop\hackaton\Отправка\output\pii_findings\version-090924.pdf__7bfd66d44a82.json

@@ -27,6 +27,7 @@ SENSITIVE_CATEGORIES = {
     "passport_rf",
     "snils",
     "inn",
+    "inn_person",
     "driver_license",
     "mrz",
     "bank_card",

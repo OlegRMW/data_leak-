@@ -17,6 +17,9 @@ from src.text_extraction.dispatcher import extract_text
 from src.utils.logging import JsonlLogger
 
 
+REPORT_FLUSH_EVERY_FILES = 10
+
+
 def parse_args() -> argparse.Namespace:
     parser = argparse.ArgumentParser(
         description="Scan a file storage, extract text, detect PII categories, and report high-risk files."
@@ -54,61 +57,76 @@ def main() -> int:
     logger = JsonlLogger(dirs.logs / "processing_log.jsonl")
     stats = ProcessingStats()
     report_rows = []
-
-    for record in scan_files(input_dir, args.max_file_size_mb):
-        stats.total_files += 1
-        if record.status == "skipped":
-            stats.skipped_files += 1
-            logger.write(record.path, "scan", "skipped", record.error or "Skipped by scanner")
-            continue
-
-        try:
-            extraction = extract_text(record, use_ocr=args.ocr, max_rows=args.max_rows)
-            if extraction.status == "skipped":
-                stats.skipped_files += 1
-                logger.write(record.path, "text_extraction", "skipped", "; ".join(extraction.warnings))
-                continue
-            if extraction.status == "error":
-                stats.error_files += 1
-                logger.write(record.path, "text_extraction", "error", "; ".join(extraction.warnings))
-                continue
-
-            stats.processed_files += 1
-            text_path = write_extracted_text(dirs.extracted_texts, record, extraction.text)
-            pii_result = detect_pii(record, extraction.text, extraction.metadata)
-            table_analysis = analyze_table_file(record, max_rows=args.max_rows)
-            if table_analysis:
-                pii_result.metadata["table_analysis"] = table_analysis
-            findings_path = write_pii_findings(dirs.pii_findings, record, pii_result)
-            doc_type = detect_document_type(record, extraction.text, extraction.metadata, pii_result)
-            risk = classify_risk(record, extraction.text, extraction.metadata, pii_result, doc_type)
-
-            if risk.include_in_report:
-                report_rows.append(
-                    {
-                        "path": str(record.path),
-                        "relative_path": record.relative_path,
-                        "file_format": record.extension,
-                        "document_type": doc_type,
-                        "pii_categories": sorted(pii_result.categories.keys()),
-                        "finding_counts": {name: item.count for name, item in pii_result.categories.items()},
-                        "features": pii_result.features,
-                        "risk_level": risk.level,
-                        "risk_score": risk.score,
-                        "reasons": risk.reasons,
-                        "recommendation": risk.recommendation,
-                        "table_analysis": pii_result.metadata.get("table_analysis"),
-                        "extracted_text_path": str(text_path),
-                        "pii_findings_path": str(findings_path),
-                    }
-                )
-
-            logger.write(record.path, "pipeline", "ok", f"risk={risk.level}; score={risk.score}")
-        except Exception as exc:
-            stats.error_files += 1
-            logger.write(record.path, "pipeline", "error", repr(exc))
-
     write_reports(dirs.reports, report_rows, stats)
+
+    try:
+        for record in scan_files(input_dir, args.max_file_size_mb):
+            stats.total_files += 1
+            should_flush_report = stats.total_files % REPORT_FLUSH_EVERY_FILES == 0
+            if record.status == "skipped":
+                stats.skipped_files += 1
+                logger.write(record.path, "scan", "skipped", record.error or "Skipped by scanner")
+                if should_flush_report:
+                    write_reports(dirs.reports, report_rows, stats)
+                continue
+
+            try:
+                extraction = extract_text(record, use_ocr=args.ocr, max_rows=args.max_rows)
+                if extraction.status == "skipped":
+                    stats.skipped_files += 1
+                    logger.write(record.path, "text_extraction", "skipped", "; ".join(extraction.warnings))
+                    if should_flush_report:
+                        write_reports(dirs.reports, report_rows, stats)
+                    continue
+                if extraction.status == "error":
+                    stats.error_files += 1
+                    logger.write(record.path, "text_extraction", "error", "; ".join(extraction.warnings))
+                    if should_flush_report:
+                        write_reports(dirs.reports, report_rows, stats)
+                    continue
+
+                stats.processed_files += 1
+                text_path = write_extracted_text(dirs.extracted_texts, record, extraction.text)
+                pii_result = detect_pii(record, extraction.text, extraction.metadata)
+                table_analysis = analyze_table_file(record, max_rows=args.max_rows)
+                if table_analysis:
+                    pii_result.metadata["table_analysis"] = table_analysis
+                findings_path = write_pii_findings(dirs.pii_findings, record, pii_result)
+                doc_type = detect_document_type(record, extraction.text, extraction.metadata, pii_result)
+                risk = classify_risk(record, extraction.text, extraction.metadata, pii_result, doc_type)
+
+                if risk.include_in_report:
+                    report_rows.append(
+                        {
+                            "path": str(record.path),
+                            "relative_path": record.relative_path,
+                            "file_format": record.extension,
+                            "document_type": doc_type,
+                            "pii_categories": sorted(pii_result.categories.keys()),
+                            "finding_counts": {name: item.count for name, item in pii_result.categories.items()},
+                            "features": pii_result.features,
+                            "risk_level": risk.level,
+                            "risk_score": risk.score,
+                            "reasons": risk.reasons,
+                            "recommendation": risk.recommendation,
+                            "table_analysis": pii_result.metadata.get("table_analysis"),
+                            "extracted_text_path": str(text_path),
+                            "pii_findings_path": str(findings_path),
+                        }
+                    )
+                    should_flush_report = True
+
+                logger.write(record.path, "pipeline", "ok", f"risk={risk.level}; score={risk.score}")
+                if should_flush_report:
+                    write_reports(dirs.reports, report_rows, stats)
+            except Exception as exc:
+                stats.error_files += 1
+                logger.write(record.path, "pipeline", "error", repr(exc))
+                if should_flush_report:
+                    write_reports(dirs.reports, report_rows, stats)
+    finally:
+        write_reports(dirs.reports, report_rows, stats)
+
     print(f"Done. Processed: {stats.processed_files}; skipped: {stats.skipped_files}; errors: {stats.error_files}")
     print(f"Reports: {dirs.reports}")
     return 0

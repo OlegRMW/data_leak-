@@ -648,28 +648,4 @@ For example, we process information about requests to remove content from our se
 
 ## third parties
 
-For example, we process your information to report use statistics to rights holders about how their content was used in our services. We may also process your information if people search for your name and we display search results for sites containing publicly available information about you.
-
-## use the information we collect across our services
-
-Depending on your available settings, some examples of how we use the information we collect across our services include:
-
-- When you're signed in to your Google Account and search on Google, you can see search results from the public web, along with relevant information from the content you have in other Google products, like Gmail or Google Calendar. This can include things like the status of your upcoming ights, restaurant, and hotel reservations, or your photos. Learn more
-- If you have communicated with someone via Gmail and want to add them to a Google Doc or an event in Google Calendar, Google makes it easy to do so by autocompleting their email address when you start to type in their name. This feature makes it easier to share things with people you know. Learn more
-- The Google app can use data that you have stored in other Google products to show you personalized content, depending on your settings. For example, if you have searches stored in your Web &amp; App Activity, the Google app can show you news articles and other information about your interests, like sports scores, based on your activity.
-- If you connect your Google Account to your Google Home, you can manage your information and get things done through the Google Assistant. For example, you can add events to your Google Calendar or get your schedule for the day, ask for status updates on your upcoming ight, or send information like driving directions to your phone. Learn more
-- If you're a user in the EU, the decisions you make on linking services will affect how certain Google services can use the data across our services.
-
-## Views and interactions with content and ads
-
-For example, we collect information about views and interactions with ads so we can provide aggregated reports to advertisers, like telling them whether we served their ad on a page and whether the ad was likely seen by a viewer. We may also measure other interactions, such as how you move your mouse over an ad or if you interact with the page on which the ad appears.
-
-## Voice and audio information
-
-For example, you can choose whether you want Google to save an audio recording to your Google Account when you interact with Google Search, Assistant, and Maps. When your device detects an audio activation command, like 'Hey Google,' Google records your voice and audio plus a few seconds before the activation. Learn more
-
-## your activity on other sites and apps
-
-This activity might come from your use of Google services, like from syncing your account with Chrome or your visits to sites and apps that partner with Google. Many websites and apps partner with Google to improve their content and services. For example, a website might use our advertising services (like AdSense) or analytics tools (like Google Analytics), or it might embed other content (such as videos from YouTube). These services may share information about your activity with Google and, depending on your account settings and the products in use (for instance, when a partner uses Google Analytics in conjunction with our advertising services), this data may be associated with your personal information.
-
-Learn more about how Google uses data when you use our partners' sites or apps.
+For example, we process your information to report use statistics to rights holders about how their content was used in our services. We may also process your information if

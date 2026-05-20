@@ -1,0 +1,65 @@
+{
+  "file_path": "C:\\Users\\Admin\\Desktop\\hackaton\\Отправка\\share\\share\\Тесты\\%D0%9F%D0%A3%D0%91%D0%9B%D0%98%D0%A7%D0%9D%D0%AB%D0%99%20%D0%9E%D0%A2%D0%A7%D0%81%D0%A2%20%D0%A2%D0%9A%20%D0%AE%D0%A4%D0%A3%202020_0.pdf",
+  "relative_path": "%D0%9F%D0%A3%D0%91%D0%9B%D0%98%D0%A7%D0%9D%D0%AB%D0%99%20%D0%9E%D0%A2%D0%A7%D0%81%D0%A2%20%D0%A2%D0%9A%20%D0%AE%D0%A4%D0%A3%202020_0.pdf",
+  "file_format": ".pdf",
+  "categories": {
+    "email": {
+      "count": 1,
+      "samples_masked": [
+        "tk***@sfedu.ru"
+      ]
+    },
+    "phone": {
+      "count": 4,
+      "samples_masked": [
+        "78***92",
+        "79***46",
+        "79***66"
+      ]
+    },
+    "full_name": {
+      "count": 2,
+      "samples_masked": [
+        "Е*** З***",
+        "И*** Х***"
+      ]
+    }
+  },
+  "features": {
+    "has_passport_and_snils": false,
+    "has_government_id_bundle": false,
+    "has_card_and_phone": false,
+    "has_payment_bundle": false,
+    "has_contact_bundle": true,
+    "has_full_identity_bundle": false,
+    "unique_persons": 2,
+    "total_findings": 7,
+    "value_findings": 7,
+    "weak_keyword_findings": 0,
+    "sensitive_findings": 0,
+    "direct_identifier_findings": 0,
+    "contact_findings": 5,
+    "financial_findings": 0,
+    "category_count": 3,
+    "sensitive_category_count": 0,
+    "text_length": 31399,
+    "file_size_bytes": 524682,
+    "is_structured": false,
+    "is_image_or_scan": false,
+    "pdn_density": 0.223,
+    "value_pdn_density": 0.223
+  },
+  "metadata": {
+    "extraction": {
+      "docling_used": true,
+      "extractor": "docling"
+    },
+    "validation": {
+      "inn": {
+        "candidates": 1,
+        "valid": 0,
+        "rejected": 1
+      }
+    }
+  }
+}

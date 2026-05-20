@@ -14,26 +14,31 @@
       "samples_masked": [
         "А*** Г***"
       ]
-    },
-    "address": {
-      "count": 1,
-      "samples_masked": [
-        "***"
-      ]
-    },
-    "health": {
-      "count": 1,
-      "samples_masked": [
-        "ан***з"
-      ]
     }
   },
   "features": {
     "has_passport_and_snils": false,
+    "has_government_id_bundle": false,
     "has_card_and_phone": false,
+    "has_payment_bundle": false,
+    "has_contact_bundle": false,
     "has_full_identity_bundle": false,
     "unique_persons": 1,
-    "pdn_density": 0.744
+    "total_findings": 2,
+    "value_findings": 2,
+    "weak_keyword_findings": 0,
+    "sensitive_findings": 0,
+    "direct_identifier_findings": 0,
+    "contact_findings": 1,
+    "financial_findings": 0,
+    "category_count": 2,
+    "sensitive_category_count": 0,
+    "text_length": 5374,
+    "file_size_bytes": 4821472,
+    "is_structured": false,
+    "is_image_or_scan": false,
+    "pdn_density": 0.372,
+    "value_pdn_density": 0.372
   },
   "metadata": {
     "extraction": {

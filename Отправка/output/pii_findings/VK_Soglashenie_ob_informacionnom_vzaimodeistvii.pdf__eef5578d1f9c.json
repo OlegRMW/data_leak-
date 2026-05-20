@@ -2,21 +2,30 @@
   "file_path": "C:\\Users\\Admin\\Desktop\\hackaton\\Отправка\\share\\share\\Документы партнеров\\VK_Soglashenie_ob_informacionnom_vzaimodeistvii.pdf",
   "relative_path": "VK_Soglashenie_ob_informacionnom_vzaimodeistvii.pdf",
   "file_format": ".pdf",
-  "categories": {
-    "address": {
-      "count": 10,
-      "samples_masked": [
-        "ад***с",
-        "***"
-      ]
-    }
-  },
+  "categories": {},
   "features": {
     "has_passport_and_snils": false,
+    "has_government_id_bundle": false,
     "has_card_and_phone": false,
+    "has_payment_bundle": false,
+    "has_contact_bundle": false,
     "has_full_identity_bundle": false,
     "unique_persons": 0,
-    "pdn_density": 1.408
+    "total_findings": 0,
+    "value_findings": 0,
+    "weak_keyword_findings": 0,
+    "sensitive_findings": 0,
+    "direct_identifier_findings": 0,
+    "contact_findings": 0,
+    "financial_findings": 0,
+    "category_count": 0,
+    "sensitive_category_count": 0,
+    "text_length": 7102,
+    "file_size_bytes": 169466,
+    "is_structured": false,
+    "is_image_or_scan": false,
+    "pdn_density": 0.0,
+    "value_pdn_density": 0.0
   },
   "metadata": {
     "extraction": {

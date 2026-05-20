@@ -9,15 +9,7 @@
         "he***@dposkillbox.ru"
       ]
     },
-    "passport_rf": {
-      "count": 9,
-      "samples_masked": [
-        "77***20",
-        "77***05",
-        "77***64"
-      ]
-    },
-    "inn": {
+    "inn_legal": {
       "count": 9,
       "samples_masked": [
         "77***20",
@@ -38,25 +30,35 @@
       ]
     },
     "address": {
-      "count": 39,
-      "samples_masked": [
-        "ад***с",
-        "***"
-      ]
-    },
-    "health": {
       "count": 1,
       "samples_masked": [
-        "ан***з"
+        "ад***и"
       ]
     }
   },
   "features": {
     "has_passport_and_snils": false,
+    "has_government_id_bundle": false,
     "has_card_and_phone": false,
+    "has_payment_bundle": true,
+    "has_contact_bundle": false,
     "has_full_identity_bundle": false,
     "unique_persons": 0,
-    "pdn_density": 1.906
+    "total_findings": 13,
+    "value_findings": 12,
+    "weak_keyword_findings": 1,
+    "sensitive_findings": 0,
+    "direct_identifier_findings": 0,
+    "contact_findings": 2,
+    "financial_findings": 2,
+    "category_count": 5,
+    "sensitive_category_count": 0,
+    "text_length": 32000,
+    "file_size_bytes": 195234,
+    "is_structured": false,
+    "is_image_or_scan": false,
+    "pdn_density": 0.406,
+    "value_pdn_density": 0.375
   },
   "metadata": {
     "extraction": {
@@ -64,6 +66,11 @@
       "extractor": "pdfplumber"
     },
     "validation": {
+      "passport_rf_generic": {
+        "candidates": 9,
+        "valid": 0,
+        "rejected": 9
+      },
       "inn": {
         "candidates": 9,
         "valid": 9,

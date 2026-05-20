@@ -3,32 +3,42 @@
   "relative_path": "politika_konfidencialnosti.pdf",
   "file_format": ".pdf",
   "categories": {
-    "passport_rf": {
-      "count": 1,
-      "samples_masked": [
-        "77***18"
-      ]
-    },
-    "inn": {
+    "inn_legal": {
       "count": 1,
       "samples_masked": [
         "77***18"
       ]
     },
     "address": {
-      "count": 9,
+      "count": 1,
       "samples_masked": [
-        "ад***с",
         "***"
       ]
     }
   },
   "features": {
     "has_passport_and_snils": false,
+    "has_government_id_bundle": false,
     "has_card_and_phone": false,
+    "has_payment_bundle": false,
+    "has_contact_bundle": false,
     "has_full_identity_bundle": false,
     "unique_persons": 0,
-    "pdn_density": 1.14
+    "total_findings": 2,
+    "value_findings": 1,
+    "weak_keyword_findings": 1,
+    "sensitive_findings": 0,
+    "direct_identifier_findings": 0,
+    "contact_findings": 1,
+    "financial_findings": 0,
+    "category_count": 2,
+    "sensitive_category_count": 0,
+    "text_length": 9651,
+    "file_size_bytes": 152579,
+    "is_structured": false,
+    "is_image_or_scan": false,
+    "pdn_density": 0.207,
+    "value_pdn_density": 0.104
   },
   "metadata": {
     "extraction": {
@@ -36,6 +46,11 @@
       "extractor": "docling"
     },
     "validation": {
+      "passport_rf_generic": {
+        "candidates": 1,
+        "valid": 0,
+        "rejected": 1
+      },
       "inn": {
         "candidates": 1,
         "valid": 1,
