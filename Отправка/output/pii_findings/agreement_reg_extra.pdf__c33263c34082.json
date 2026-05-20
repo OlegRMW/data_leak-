@@ -1,0 +1,34 @@
+{
+  "file_path": "C:\\Users\\Admin\\Desktop\\hackaton\\Отправка\\share\\share\\Документы партнеров\\agreement_reg_extra.pdf",
+  "relative_path": "agreement_reg_extra.pdf",
+  "file_format": ".pdf",
+  "categories": {
+    "email": {
+      "count": 1,
+      "samples_masked": [
+        "in***@education.vk.company"
+      ]
+    },
+    "address": {
+      "count": 20,
+      "samples_masked": [
+        "ад***с",
+        "***",
+        "***"
+      ]
+    }
+  },
+  "features": {
+    "has_passport_and_snils": false,
+    "has_card_and_phone": false,
+    "has_full_identity_bundle": false,
+    "unique_persons": 0,
+    "pdn_density": 1.118
+  },
+  "metadata": {
+    "extraction": {
+      "docling_used": true,
+      "extractor": "docling"
+    }
+  }
+}

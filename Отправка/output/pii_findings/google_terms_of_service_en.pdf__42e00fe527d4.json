@@ -1,0 +1,19 @@
+{
+  "file_path": "C:\\Users\\Admin\\Desktop\\hackaton\\Отправка\\share\\share\\Документы партнеров\\google_terms_of_service_en.pdf",
+  "relative_path": "google_terms_of_service_en.pdf",
+  "file_format": ".pdf",
+  "categories": {},
+  "features": {
+    "has_passport_and_snils": false,
+    "has_card_and_phone": false,
+    "has_full_identity_bundle": false,
+    "unique_persons": 0,
+    "pdn_density": 0.0
+  },
+  "metadata": {
+    "extraction": {
+      "docling_used": true,
+      "extractor": "docling"
+    }
+  }
+}

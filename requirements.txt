@@ -1,0 +1,15 @@
+pandas
+pyarrow
+openpyxl
+xlrd
+python-docx
+pypdf
+pdfplumber
+beautifulsoup4
+Pillow
+pytesseract
+pypdfium2
+striprtf
+tqdm
+# Optional universal document converter. If it is not installed, the project uses local fallback extractors.
+docling

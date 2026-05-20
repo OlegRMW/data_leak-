@@ -1,0 +1,74 @@
+{
+  "file_path": "C:\\Users\\Admin\\Desktop\\hackaton\\Отправка\\share\\share\\Документы партнеров\\version-090924.pdf",
+  "relative_path": "version-090924.pdf",
+  "file_format": ".pdf",
+  "categories": {
+    "email": {
+      "count": 1,
+      "samples_masked": [
+        "he***@dposkillbox.ru"
+      ]
+    },
+    "passport_rf": {
+      "count": 9,
+      "samples_masked": [
+        "77***20",
+        "77***05",
+        "77***64"
+      ]
+    },
+    "inn": {
+      "count": 9,
+      "samples_masked": [
+        "77***20",
+        "77***05",
+        "77***64"
+      ]
+    },
+    "bik": {
+      "count": 1,
+      "samples_masked": [
+        "04***74"
+      ]
+    },
+    "bank_account": {
+      "count": 1,
+      "samples_masked": [
+        "40***94"
+      ]
+    },
+    "address": {
+      "count": 39,
+      "samples_masked": [
+        "ад***с",
+        "***"
+      ]
+    },
+    "health": {
+      "count": 1,
+      "samples_masked": [
+        "ан***з"
+      ]
+    }
+  },
+  "features": {
+    "has_passport_and_snils": false,
+    "has_card_and_phone": false,
+    "has_full_identity_bundle": false,
+    "unique_persons": 0,
+    "pdn_density": 1.906
+  },
+  "metadata": {
+    "extraction": {
+      "pages": 10,
+      "extractor": "pdfplumber"
+    },
+    "validation": {
+      "inn": {
+        "candidates": 9,
+        "valid": 9,
+        "rejected": 0
+      }
+    }
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "file_path": "C:\\Users\\Admin\\Desktop\\hackaton\\Отправка\\share\\share\\Документы партнеров\\rules.pdf",
+  "relative_path": "rules.pdf",
+  "file_format": ".pdf",
+  "categories": {
+    "email": {
+      "count": 3,
+      "samples_masked": [
+        "do***@dposkillbox.ru",
+        "ca***@skillbox.ru",
+        "za***@skillbox.ru"
+      ]
+    },
+    "phone": {
+      "count": 1,
+      "samples_masked": [
+        "78***21"
+      ]
+    },
+    "passport_rf": {
+      "count": 1,
+      "samples_masked": [
+        "97***80"
+      ]
+    },
+    "inn": {
+      "count": 1,
+      "samples_masked": [
+        "97***80"
+      ]
+    },
+    "address": {
+      "count": 10,
+      "samples_masked": [
+        "ад***с",
+        "***"
+      ]
+    },
+    "health": {
+      "count": 1,
+      "samples_masked": [
+        "ан***з"
+      ]
+    }
+  },
+  "features": {
+    "has_passport_and_snils": false,
+    "has_card_and_phone": false,
+    "has_full_identity_bundle": false,
+    "unique_persons": 0,
+    "pdn_density": 0.483
+  },
+  "metadata": {
+    "extraction": {
+      "docling_used": true,
+      "extractor": "docling"
+    },
+    "validation": {
+      "inn": {
+        "candidates": 1,
+        "valid": 1,
+        "rejected": 0
+      }
+    }
+  }
+}
