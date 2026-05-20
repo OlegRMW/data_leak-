@@ -4,14 +4,25 @@ from src.models import ExtractionResult, FileRecord
 from src.utils.text import normalize_text, truncate_text
 
 
+_CONVERTER = None
+
+
+def get_docling_converter():
+    global _CONVERTER
+    if _CONVERTER is None:
+        from docling.document_converter import DocumentConverter
+
+        _CONVERTER = DocumentConverter()
+    return _CONVERTER
+
+
 def extract_with_docling(record: FileRecord) -> ExtractionResult:
     try:
-        from docling.document_converter import DocumentConverter
+        converter = get_docling_converter()
     except Exception as exc:
         return ExtractionResult("", "skipped", warnings=[f"Docling unavailable: {exc.__class__.__name__}"])
 
     try:
-        converter = DocumentConverter()
         converted = converter.convert(str(record.path))
         document = converted.document
         text = ""

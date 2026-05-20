@@ -2,14 +2,7 @@
   "file_path": "C:\\Users\\Admin\\Desktop\\hackaton\\Отправка\\share\\share\\Документы партнеров\\%D0%92%D1%81%D0%B5%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%B8%D1%81%D1%8C_%D0%B6%D0%B8%D0%B2%D0%BE%D1%82%D0%BD%D1%8B%D1%85.pdf",
   "relative_path": "%D0%92%D1%81%D0%B5%D1%80%D0%BE%D1%81%D1%81%D0%B8%D0%B9%D1%81%D0%BA%D0%B0%D1%8F_%D0%BF%D0%B5%D1%80%D0%B5%D0%BF%D0%B8%D1%81%D1%8C_%D0%B6%D0%B8%D0%B2%D0%BE%D1%82%D0%BD%D1%8B%D1%85.pdf",
   "file_format": ".pdf",
-  "categories": {
-    "address": {
-      "count": 2,
-      "samples_masked": [
-        "пр***т"
-      ]
-    }
-  },
+  "categories": {},
   "features": {
     "has_passport_and_snils": false,
     "has_government_id_bundle": false,
@@ -18,20 +11,20 @@
     "has_contact_bundle": false,
     "has_full_identity_bundle": false,
     "unique_persons": 0,
-    "total_findings": 2,
+    "total_findings": 0,
     "value_findings": 0,
-    "weak_keyword_findings": 2,
+    "weak_keyword_findings": 0,
     "sensitive_findings": 0,
     "direct_identifier_findings": 0,
-    "contact_findings": 2,
+    "contact_findings": 0,
     "financial_findings": 0,
-    "category_count": 1,
+    "category_count": 0,
     "sensitive_category_count": 0,
-    "text_length": 7815,
+    "text_length": 3037,
     "file_size_bytes": 2800670,
     "is_structured": false,
     "is_image_or_scan": false,
-    "pdn_density": 0.256,
+    "pdn_density": 0.0,
     "value_pdn_density": 0.0
   },
   "metadata": {
